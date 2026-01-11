@@ -1,0 +1,2 @@
+# properties/utils.py
+
